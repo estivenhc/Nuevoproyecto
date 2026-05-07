@@ -5,6 +5,11 @@ function obtenerMensaje() {
   return "¡Hola Mundo desde Node.js en la nube!";
 }
 
+function obtenerHora() {
+  const ahora = new Date(); // Date()
+  return ahora.toLocalestring("es-PE", {timezone: "Aerica/Lima"});
+}
+
 app.get("/", (req, res) => {
   res.send(obtenerMensaje());
 });
